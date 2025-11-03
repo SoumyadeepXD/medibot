@@ -1,0 +1,75 @@
+Age,Sex,BP,Cholesterol,Na_to_K,Symptoms,Drug
+25,F,NORMAL,NORMAL,15.0,"fever, headache",Paracetamol
+30,M,HIGH,HIGH,12.5,"body pain, swelling",Ibuprofen
+35,F,NORMAL,LOW,18.0,"sore throat, cough",Azithromycin
+40,M,NORMAL,NORMAL,14.0,"stomach pain, acidity",Omeprazole
+28,F,LOW,NORMAL,11.5,"skin infection, redness",Clindamycin
+22,M,NORMAL,NORMAL,13.2,"fever, muscle ache",Paracetamol
+45,F,HIGH,HIGH,10.8,"chest pain, breathlessness",Refer_to_physician
+50,M,HIGH,HIGH,9.5,"high blood sugar, fatigue",Refer_to_physician
+60,F,HIGH,HIGH,8.9,"joint pain, swelling",Ibuprofen
+33,M,NORMAL,NORMAL,16.5,"ear pain, discharge",Amoxicillin
+26,F,NORMAL,NORMAL,17.8,"urinary burning, frequency",Ciprofloxacin
+38,M,NORMAL,NORMAL,13.7,"acid reflux, heartburn",Pantoprazole
+42,F,NORMAL,HIGH,14.9,"constipation, bloating",Domperidone
+19,M,LOW,NORMAL,20.1,"fever, nausea",Paracetamol
+55,F,HIGH,HIGH,11.2,severe cough with phlegm,Amoxicillin
+29,M,NORMAL,NORMAL,15.6,"headache, cold, nasal congestion",Cetirizine
+31,F,NORMAL,NORMAL,16.0,"itchy eyes, sneezing",Loratadine
+46,M,HIGH,NORMAL,12.3,"leg swelling, pain",Refer_to_physician
+34,F,NORMAL,NORMAL,18.4,"throat pain, difficulty swallowing",Azithromycin
+27,M,NORMAL,NORMAL,13.9,"diarrhea, abdominal cramps",Metronidazole
+52,F,HIGH,HIGH,10.2,"heartburn, reflux at night",Omeprazole
+24,M,NORMAL,NORMAL,19.0,"migraine, visual aura",Paracetamol
+36,F,NORMAL,NORMAL,14.6,"toothache, gum swelling",Amoxicillin
+39,M,NORMAL,HIGH,12.1,back pain after injury,Ibuprofen
+21,F,LOW,NORMAL,20.5,"vaginal itching, discharge",Fluconazole
+47,M,HIGH,HIGH,9.8,"dizziness, fainting",Refer_to_physician
+43,F,NORMAL,NORMAL,13.4,skin rash after bite,Clindamycin
+32,M,NORMAL,NORMAL,16.9,sore throat with fever,Azithromycin
+58,F,HIGH,HIGH,10.5,"persistent cough, weight loss",Refer_to_physician
+26,F,NORMAL,NORMAL,17.2,"cold, runny nose, sore throat",Cetirizine
+49,M,HIGH,NORMAL,11.9,acid reflux after meals,Pantoprazole
+37,F,NORMAL,NORMAL,15.3,"fever, rash, joint pain",Doxycycline
+23,M,NORMAL,NORMAL,18.7,"athlete foot, itching",Nystatin
+41,F,NORMAL,HIGH,12.8,urine infection symptoms,Ciprofloxacin
+54,M,HIGH,HIGH,9.9,chest tightness on exertion,Refer_to_physician
+29,F,NORMAL,NORMAL,16.2,"menstrual cramps, lower abdominal pain",Paracetamol
+35,M,NORMAL,NORMAL,14.1,"sprain, swelling",Ibuprofen
+44,F,NORMAL,NORMAL,13.6,"sinus pain, facial pressure",Amoxicillin
+30,M,NORMAL,NORMAL,17.6,"stomach cramps, gas",Domperidone
+20,F,LOW,NORMAL,19.8,"acne, pimples",Clindamycin
+62,M,HIGH,HIGH,8.7,"confusion, severe weakness",Refer_to_physician
+27,F,NORMAL,NORMAL,16.7,"mild fever, cough",Paracetamol
+33,M,NORMAL,NORMAL,14.8,throat irritation after antibiotics,Probiotic
+48,F,HIGH,HIGH,11.0,"frequent urination, burning",Ciprofloxacin
+39,M,NORMAL,NORMAL,15.9,"ear blockage, hearing reduced",Refer_to_physician
+56,F,HIGH,HIGH,10.1,"severe acid reflux, weight loss",Pantoprazole
+24,M,NORMAL,NORMAL,18.2,fever with body ache,Paracetamol
+31,F,NORMAL,NORMAL,16.4,allergic rash after food,Levocetirizine
+45,M,HIGH,NORMAL,12.0,knee pain chronic,Ibuprofen
+53,F,HIGH,HIGH,10.4,recurrent yeast infection,Fluconazole
+29,M,NORMAL,NORMAL,17.0,"open wound infection, pus",Amoxicillin
+36,F,NORMAL,NORMAL,14.3,"bronchitis symptoms, cough",Azithromycin
+22,M,NORMAL,NORMAL,19.5,"nausea after food, burping",Domperidone
+40,F,NORMAL,NORMAL,13.8,"tonsillitis, severe throat pain",Azithromycin
+50,M,HIGH,HIGH,9.6,severe joint pain rheumatoid,Refer_to_rheumatologist
+28,F,NORMAL,NORMAL,16.1,"itchy scalp, flaking",Ketoconazole
+34,M,NORMAL,NORMAL,15.4,"fever, headache prolonged",Doxycycline
+61,F,HIGH,HIGH,8.5,"shortness of breath, cough",Refer_to_physician
+26,M,NORMAL,NORMAL,17.9,cold symptoms with sneezing,Cetirizine
+38,F,NORMAL,NORMAL,14.5,stomach pain after antibiotics,Probiotic
+30,M,NORMAL,NORMAL,16.8,fever and sore throat rapidly onset,Azithromycin
+55,F,HIGH,HIGH,10.0,severe back pain chronic,Refer_to_physician
+43,M,NORMAL,NORMAL,13.1,skin allergy after insect bite,Clindamycin
+21,F,LOW,NORMAL,20.3,"oral thrush, white patches",Nystatin
+49,M,HIGH,NORMAL,11.7,frequent heartburn episodes,Omeprazole
+37,F,NORMAL,NORMAL,15.7,fever with chills,Paracetamol
+42,M,NORMAL,NORMAL,12.6,muscle strain after exercise,Ibuprofen
+57,F,HIGH,HIGH,10.3,persistent urinary symptoms,Ciprofloxacin
+32,M,NORMAL,NORMAL,16.6,"sore throat, mild fever",Azithromycin
+48,F,HIGH,HIGH,10.9,"severe indigestion, bloating",Omeprazole
+25,M,NORMAL,NORMAL,18.5,"headache, mild fever",Paracetamol
+54,F,HIGH,HIGH,9.7,"chronic cough, weight loss",Refer_to_physician
+18,Male,LOW,LOW,5.0,back pain,Refer_to_physician
+18,Male,LOW,LOW,5.0,"headache, body pain",Paracetamol
